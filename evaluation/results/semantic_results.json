@@ -1,0 +1,67 @@
+{
+  "strategy": "semantic",
+  "results": [
+    {
+      "question": "What was Apple's total revenue in 2023?",
+      "ground_truth": "Apple's total revenue in 2023 was $383.3 billion.",
+      "response": "The provided documents list multiple figures for total net sales, with the most frequently cited being $383,285. This figure is explicitly labeled as \"Total net sales\" in the context and corresponds to the fiscal year ending September 30, 2023 (as indicated by the document source \"aapl-20230930.pdf\"). Based on this, Apple's total revenue for 2023 is $383,285 million. \n\nAnswer: $383,285 million",
+      "metrics": {
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "context_precision": 0.75,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "question": "What was Apple's net income in 2023?",
+      "ground_truth": "Apple's net income in 2023 was $97.0 billion.",
+      "response": "The net income for Apple in 2023 was $96,995 million, as stated in the provided context from the aapl-20230930.pdf document. This is the first value listed under \"Net income\" in the source. \n\n**Answer:** $96,995 million",
+      "metrics": {
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "context_precision": 0.85,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "question": "What was Apple's total revenue in 2022?",
+      "ground_truth": "Apple's total revenue in 2022 was $394.3 billion.",
+      "response": "The total revenue for Apple in 2022, as stated in the provided context, is **$394,328**. This value corresponds to the most recent figure listed under \"Total net sales\" and aligns with the 8% growth rate mentioned, indicating it represents the 2022 fiscal year. \n\nAnswer: $394,328",
+      "metrics": {
+        "faithfulness": 0.5,
+        "answer_relevance": 1.0,
+        "context_precision": 0.3333333333333333,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "question": "What was Apple's net income in 2022?",
+      "ground_truth": "Apple's net income in 2022 was $99.8 billion.",
+      "response": "Apple's net income in 2022 was $99,803 million, as listed in the provided document (aapl-20220924.pdf) under the \"Net income\" section. The figures are presented in order, with the first value corresponding to the most recent period (2022), followed by prior years. \n\nAnswer: $99,803 million",
+      "metrics": {
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "context_precision": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "question": "What was Apple's iPhone revenue in 2023?",
+      "ground_truth": "Apple's iPhone revenue in 2023 was $200.6 billion.",
+      "response": "The iPhone revenue for Apple in 2023, as per the provided context, is **$200,583 million**. This is derived from the first figure listed in the table for the period ending September 30, 2023 (fiscal 2023), with the corresponding percentage change indicated as -2% compared to the prior year. \n\nAnswer: $200,583 million",
+      "metrics": {
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "context_precision": 0.85,
+        "context_recall": 0.0
+      }
+    }
+  ],
+  "avg_metrics": {
+    "faithfulness": 0.9,
+    "answer_relevance": 1.0,
+    "context_precision": 0.7566666666666666,
+    "context_recall": 0.8,
+    "overall": 0.8641666666666666
+  }
+}
